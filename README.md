@@ -1,2 +1,2 @@
 # GUI
-GUI for a industrial project
+GUI for an industrial project
